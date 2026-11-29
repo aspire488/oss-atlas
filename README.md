@@ -102,6 +102,19 @@ It follows work beyond the commit: the original problem, implementation, regress
 
 ---
 
+## 02 — First-party engineering systems
+
+These projects are tracked separately from upstream contributions: they are original systems, not external PRs.
+
+| Project | Current evidence | Next proof point |
+|---|---|---|
+| [Universal Engineering Augmentation](https://github.com/aspire488/Universal-Engineering-Augmentation) | Public alpha; package metadata and `uea-verify` CLI exist; reproducible benchmark harness covers Tree-sitter (Python/Go/Rust), Z3, Hypothesis and minimal verification. CI has recent passing runs. | Publish a tagged distribution; provide a multi-run benchmark artifact with host metadata; do not claim LLM token savings until host telemetry is measured. |
+| [AURA](https://github.com/aspire488/AURA) | Active branch is `integration-validation`; backend, API, extension and integration test code are present. Latest source commit: 5 November 2026. No application CI baseline was confirmed. | Repair false-positive knowledge test, add deterministic CI, run the Docker-backed integration suite, publish results. |
+
+**Verification boundary:** repository structure and test files prove implementation exists; they do not prove that the complete system runs successfully. See [AURA verification issue #2](https://github.com/aspire488/AURA/issues/2) and [UEA package publication issue #34](https://github.com/aspire488/Universal-Engineering-Augmentation/issues/34).
+
+---
+
 ## 02 — Explore the archive
 
 <table>
