@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on November 19, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on November 29, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -9,10 +9,10 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 | Status | Count |
 |---|---:|
 | Merged upstream | 15 |
-| Open upstream | 27 |
+| Open upstream | 26 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
-| **External OSS PRs** | **69** |
+| **External OSS PRs** | **68** |
 
 ## Merged upstream
 - [RajX-dev/N3MO #39 — Ruby/Kotlin language routing regression coverage](https://github.com/RajX-dev/N3MO/pull/39) — merged 2026-10-31; maintainer Raj Shekhar confirmed merge into `main`.
@@ -45,7 +45,6 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [NousResearch/hermes-agent #123850 — fix(batch): keep tool-search bridge trajectories](https://github.com/NousResearch/hermes-agent/pull/123850)
 - [Younesfdj/gitfut #125 — Fix/active years from contributions](https://github.com/Younesfdj/gitfut/pull/125)
 - [PyCalendar/icalendar #1835 — Fix/start end duration mismatch](https://github.com/PyCalendar/icalendar/pull/1835) — open; rebased onto upstream `main` at `02a7754` on 2026-11-01; head `fdc741d`; mergeable (no conflicts); Ruff passed; overall status pending
-- [KARAN-D05/TopoCore #1 — detect repeated spatial execution states](https://github.com/KARAN-D05/TopoCore/pull/1)
 - [cloudflare/quiche #2759 — ignore ACKs for non-in-flight packets](https://github.com/cloudflare/quiche/pull/2759)
 - [cloudflare/quiche #2758 — verify peers with a custom CA](https://github.com/cloudflare/quiche/pull/2758)
 - [intellij-powershell/intellij-powershell #506 — resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506)
