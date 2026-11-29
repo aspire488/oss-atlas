@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-11-19",
+  "observed_at": "2026-11-29",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
-    "total": 69,
+    "total": 68,
     "merged": 15,
-    "open_upstream": 27,
+    "open_upstream": 26,
     "open_fork": 0,
     "closed": 27
   },
@@ -42,17 +42,6 @@
       "pr": 2457,
       "status": "merged",
       "summary": "merged 2026-09-23",
-      "source": "github"
-    },
-    {
-      "id": "KARAN-D05/TopoCore#1",
-      "title": "KARAN-D05/TopoCore #1 — detect repeated spatial execution states",
-      "url": "https://github.com/KARAN-D05/TopoCore/pull/1",
-      "owner": "KARAN-D05",
-      "repository": "TopoCore",
-      "pr": 1,
-      "status": "open_upstream",
-      "summary": "",
       "source": "github"
     },
     {
