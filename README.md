@@ -64,6 +64,12 @@ It follows work beyond the commit: the original problem, implementation, regress
 
 ---
 
+## 01 — Release recognition
+
+**Microsoft PyRIT v1.2.0 · officially credited contributor** — Microsoft's [13 November 2026 release notes](https://github.com/microsoft/PyRIT/releases/tag/v1.2.0) list **@aspire488** in **New Contributors**, linked to [PR #2762 — Dataset Summary API](https://github.com/microsoft/PyRIT/pull/2762). This is explicit upstream release-note attribution, not just a merged-PR listing. [Read the evidence record](research/2026-11-30-pyrit-v1.2.0-release-credit.md).
+
+---
+
 ## 01 — Selected work
 
 <sub>A FEW UPSTREAM OUTCOMES · THE FULL RECORD IS LINKED BELOW</sub>
