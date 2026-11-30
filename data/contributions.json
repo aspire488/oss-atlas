@@ -141,8 +141,13 @@
       "repository": "PyRIT",
       "pr": 2762,
       "status": "merged",
-      "summary": "merged 2026-09-24",
-      "source": "github"
+      "summary": "merged 2026-09-24; explicitly listed in Microsoft's PyRIT v1.2.0 New Contributors release notes (published 2026-11-13)",
+      "source": "github",
+      "release_credit": {
+        "version": "v1.2.0",
+        "published_at": "2026-11-13",
+        "url": "https://github.com/microsoft/PyRIT/releases/tag/v1.2.0"
+      }
     },
     {
       "id": "open-telemetry/opentelemetry-erlang-contrib#822",
