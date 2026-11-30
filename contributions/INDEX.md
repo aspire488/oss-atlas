@@ -32,6 +32,10 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 - [github-profile-analyzer #30](https://github.com/0xarchit/github-profile-analyzer/pull/30) — evidence-weighted impact scoring
 - [gh-ops #1](https://github.com/aspire488/gh-ops/pull/1) — GitHub Actions CI validation
 
+## Official release recognition
+
+- **Microsoft PyRIT v1.2.0 (13 November 2026):** the release's **New Contributors** section explicitly names [@aspire488](https://github.com/aspire488) and links [#2762 — Dataset Summary API](https://github.com/microsoft/PyRIT/pull/2762). [Official release notes](https://github.com/microsoft/PyRIT/releases/tag/v1.2.0) · [evidence record](../research/2026-11-30-pyrit-v1.2.0-release-credit.md).
+
 ## Featured active work
 
 - [Hermes Agent #134658](https://github.com/NousResearch/hermes-agent/pull/134658) — **open upstream** — fixes type-only imports for session source types under `verbatimModuleSyntax`.
