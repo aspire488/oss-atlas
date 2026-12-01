@@ -169,19 +169,19 @@ def update_readme(text: str, c: dict[str, int], today: str, changed: bool) -> st
     if "<sub>TOTAL</sub>" in text:
         for label, key in (("TOTAL", "total"), ("MERGED", "merged"),
                            ("OPEN", "open_upstream"), ("CLOSED", "closed")):
-            text = sub_once(rf"(<sub>{label}</sub><br><strong><samp>)\\d+(</samp>)",
-                            rf"\\g<1>{c[key]}\\g<2>", text, f"README {label}")
+            text = sub_once(rf"(<sub>{label}</sub><br><strong><samp>)\d+(</samp>)",
+                            rf"\g<1>{c[key]}\g<2>", text, f"README {label}")
         if changed:
-            text = sub_once(r"Snapshot: \\d{1,2} [A-Z][a-z]+ \\d{4}",
+            text = sub_once(r"Snapshot: \d{1,2} [A-Z][a-z]+ \d{4}",
                             "Snapshot: " + pretty(today, "{d} {m} {y}"), text, "README snapshot date")
     else:
         # Backward-compatible format for older README layouts and test fixtures.
         for label, key in (("EXTERNAL PRs", "total"), ("MERGED UPSTREAM", "merged"),
                            ("OPEN UPSTREAM", "open_upstream"), ("CLOSED", "closed")):
-            text = sub_once(rf"(<sub>{label}</sub></strong><br>\\s*<strong><samp>)\\d+(</samp>)",
-                            rf"\\g<1>{c[key]}\\g<2>", text, f"README {label}")
+            text = sub_once(rf"(<sub>{label}</sub></strong><br>\s*<strong><samp>)\d+(</samp>)",
+                            rf"\g<1>{c[key]}\g<2>", text, f"README {label}")
         if changed:
-            text = sub_once(r"LEDGER SNAPSHOT · \\d\\d [A-Z]+ \\d{4}",
+            text = sub_once(r"LEDGER SNAPSHOT · \d\d [A-Z]+ \d{4}",
                             pretty(today, "LEDGER SNAPSHOT · {d:02d} {m} {y}").upper(), text, "README date")
     return text
 
