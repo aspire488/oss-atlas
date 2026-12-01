@@ -166,13 +166,13 @@ def update_archive(text: str, prs: dict, new_index: dict, added, moved, today: s
 def update_readme(text: str, c: dict[str, int], today: str, changed: bool) -> str:
     text = sub_once(r"(badge/RECORDS-)\d+(-)", rf"\g<1>{c['total']}\g<2>", text, "README badge")
     text = sub_once(r'alt="\d+ tracked records"', f'alt="{c["total"]} tracked records"', text, "README alt")
-    for label, key in (("EXTERNAL PRs", "total"), ("MERGED UPSTREAM", "merged"),
-                       ("OPEN UPSTREAM", "open_upstream"), ("CLOSED", "closed")):
-        text = sub_once(rf"(<sub>{label}</sub></strong><br>\s*<strong><samp>)\d+(</samp>)",
+    for label, key in (("TOTAL", "total"), ("MERGED", "merged"),
+                       ("OPEN", "open_upstream"), ("CLOSED", "closed")):
+        text = sub_once(rf"(<sub>{label}</sub><br><strong><samp>)\d+(</samp>)",
                         rf"\g<1>{c[key]}\g<2>", text, f"README {label}")
     if changed:
-        text = sub_once(r"LEDGER SNAPSHOT · \d\d [A-Z]+ \d{4}",
-                        pretty(today, "LEDGER SNAPSHOT · {d:02d} {m} {y}").upper(), text, "README date")
+        text = sub_once(r"Snapshot: \d{1,2} [A-Z][a-z]+ \d{4}",
+                        "Snapshot: " + pretty(today, "{d} {m} {y}"), text, "README snapshot date")
     return text
 
 
