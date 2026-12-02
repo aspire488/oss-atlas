@@ -22,6 +22,8 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 
 ## Featured merged work
 
+- [intellij-powershell #506](https://github.com/intellij-powershell/intellij-powershell/pull/506) — PowerShell executable reparse-point and app execution-alias resolution, with regression coverage; **merged upstream · December 1, 2026**.
+
 - [Microsoft PyRIT #3885](https://github.com/microsoft/PyRIT/pull/3885) — **merged upstream · November 14, 2026** — rejects failed media attachment downloads; adds HTTP status handling and retryable inline errors, with regression coverage for 404 then successful retry.
 
 - [RajX-dev/N3MO #39](https://github.com/RajX-dev/N3MO/pull/39) — Ruby/Kotlin language routing regression coverage; **merged upstream · October 31, 2026**
