@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on November 30, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 2, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -8,13 +8,14 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 15 |
-| Open upstream | 26 |
+| Merged upstream | 16 |
+| Open upstream | 25 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
 | **External OSS PRs** | **68** |
 
 ## Merged upstream
+- [intellij-powershell/intellij-powershell #506 — Fix/431 resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506) — merged 2026-12-01 after maintainer approval; resolves PowerShell executable reparse points and app execution aliases, with regression coverage.
 - [RajX-dev/N3MO #39 — Ruby/Kotlin language routing regression coverage](https://github.com/RajX-dev/N3MO/pull/39) — merged 2026-10-31; maintainer Raj Shekhar confirmed merge into `main`.
 - [microsoft/PyRIT #3429 — detect external XInclude resources in XXE output scoring](https://github.com/microsoft/PyRIT/pull/3429) — merged 2026-10-26 (merge commit `0735f4c1077db4b3042495bb821fa33a625482a5`); full PyRIT suite was not run locally.
 - [0xarchit/github-profile-analyzer #30 — Fix/impact score evidence](https://github.com/0xarchit/github-profile-analyzer/pull/30) — merged 2026-09-23
@@ -47,7 +48,6 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [PyCalendar/icalendar #1835 — Fix/start end duration mismatch](https://github.com/PyCalendar/icalendar/pull/1835) — open; rebased onto upstream `main` at `02a7754` on 2026-11-01; head `fdc741d`; mergeable (no conflicts); Ruff passed; overall status pending
 - [cloudflare/quiche #2759 — ignore ACKs for non-in-flight packets](https://github.com/cloudflare/quiche/pull/2759)
 - [cloudflare/quiche #2758 — verify peers with a custom CA](https://github.com/cloudflare/quiche/pull/2758)
-- [intellij-powershell/intellij-powershell #506 — resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506)
 - [risingwavelabs/risingwave #27181 — inspect correlated refs in LogicalValues](https://github.com/risingwavelabs/risingwave/pull/27181)
 - [mvt-project/mvt #939 — STIX indicator equals](https://github.com/mvt-project/mvt/pull/939)
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4)
