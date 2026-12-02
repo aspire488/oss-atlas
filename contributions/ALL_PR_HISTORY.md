@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on November 30, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 2, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -8,8 +8,8 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 15 |
-| Open upstream | 26 |
+| Merged upstream | 16 |
+| Open upstream | 25 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
 | **External OSS PRs** | **68** |
@@ -31,6 +31,7 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [microsoft/PyRIT #2882 — Fix/exact text matching empty target](https://github.com/microsoft/PyRIT/pull/2882) — merged 2026-09-28 (merge commit `dff83aaab767f9b2b0aee68a20ab277de7e9d289`)
 
 - [microsoft/PyRIT #3885 — reject failed media attachment downloads](https://github.com/microsoft/PyRIT/pull/3885) — merged 2026-11-14 (merge commit `c33dc503dac92256834ee8aa7331876c3dfdbbce`); fixes #3852. Added HTTP status validation, retryable inline download errors, and regression coverage for HTTP 404 followed by a successful retry. 190 additions and 18 deletions across 3 files; tests were not run locally.
+- [intellij-powershell/intellij-powershell #506 — resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506) — merged 2026-12-01.
 
 ## Open upstream
 
@@ -47,7 +48,6 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [PyCalendar/icalendar #1835 — Fix/start end duration mismatch](https://github.com/PyCalendar/icalendar/pull/1835) — open; rebased onto upstream `main` at `02a7754` on 2026-11-01; head `fdc741d`; mergeable (no conflicts); Ruff passed; overall status pending
 - [cloudflare/quiche #2759 — ignore ACKs for non-in-flight packets](https://github.com/cloudflare/quiche/pull/2759)
 - [cloudflare/quiche #2758 — verify peers with a custom CA](https://github.com/cloudflare/quiche/pull/2758)
-- [intellij-powershell/intellij-powershell #506 — resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506)
 - [risingwavelabs/risingwave #27181 — inspect correlated refs in LogicalValues](https://github.com/risingwavelabs/risingwave/pull/27181)
 - [mvt-project/mvt #939 — STIX indicator equals](https://github.com/mvt-project/mvt/pull/939)
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4)

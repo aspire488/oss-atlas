@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-11-30",
+  "observed_at": "2026-12-02",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
     "total": 68,
-    "merged": 15,
-    "open_upstream": 26,
+    "merged": 16,
+    "open_upstream": 25,
     "open_fork": 0,
     "closed": 27
   },
@@ -129,8 +129,8 @@
       "owner": "intellij-powershell",
       "repository": "intellij-powershell",
       "pr": 506,
-      "status": "open_upstream",
-      "summary": "",
+      "status": "merged",
+      "summary": "merged 2026-12-01",
       "source": "github"
     },
     {
