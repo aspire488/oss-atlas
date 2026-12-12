@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 2, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 12, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -9,10 +9,10 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 | Status | Count |
 |---|---:|
 | Merged upstream | 16 |
-| Open upstream | 25 |
+| Open upstream | 26 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
-| **External OSS PRs** | **68** |
+| **External OSS PRs** | **69** |
 
 ## Merged upstream
 - [intellij-powershell/intellij-powershell #506 — Fix/431 resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506) — merged 2026-12-01 after maintainer approval; resolves PowerShell executable reparse points and app execution aliases, with regression coverage.
@@ -61,6 +61,7 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [firecrawl/firecrawl #5631 — feat(map): make sitemap file limit configurable](https://github.com/firecrawl/firecrawl/pull/5631) — opened 2026-11-07; draft.
 - [firecrawl/firecrawl #5632 — fix(search): preserve news dates with excludeDomains](https://github.com/firecrawl/firecrawl/pull/5632) — opened 2026-11-07.
 - [firecrawl/firecrawl #5803 — fix(python-sdk): align async batch errors and cancellation](https://github.com/firecrawl/firecrawl/pull/5803) — opened 2026-11-17.
+- [abhisheknaiidu/awesome-github-profile-readme #1950 — Add GitHub Wrapped to Tools](https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1950) — opened 2026-12-11.
 
 ## Open fork-side OSS work
 
