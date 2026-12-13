@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-02",
+  "observed_at": "2026-12-13",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
-    "total": 68,
-    "merged": 16,
+    "total": 69,
+    "merged": 17,
     "open_upstream": 25,
     "open_fork": 0,
     "closed": 27
@@ -768,6 +768,17 @@
       "pr": 4373,
       "status": "closed",
       "summary": "closed without merge; state verified 2026-11-19",
+      "source": "github"
+    },
+    {
+      "id": "pcqpcq/open-source-android-apps#649",
+      "title": "pcqpcq/open-source-android-apps #649 — Add Pipo to Games",
+      "url": "https://github.com/pcqpcq/open-source-android-apps/pull/649",
+      "owner": "pcqpcq",
+      "repository": "open-source-android-apps",
+      "pr": 649,
+      "status": "merged",
+      "summary": "merged 2026-12-13; adds Pipo to the curated open-source Android apps directory",
       "source": "github"
     }
   ]
