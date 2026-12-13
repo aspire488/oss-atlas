@@ -9,10 +9,10 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 | Status | Count |
 |---|---:|
 | Merged upstream | 17 |
-| Open upstream | 25 |
+| Open upstream | 28 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
-| **External OSS PRs** | **69** |
+| **External OSS PRs** | **72** |
 
 ## Merged upstream
 - [pcqpcq/open-source-android-apps #649 — Add Pipo to Games](https://github.com/pcqpcq/open-source-android-apps/pull/649) — merged 2026-12-13; Pipo added to the curated open-source Android apps directory.
@@ -62,6 +62,9 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [firecrawl/firecrawl #5631 — feat(map): make sitemap file limit configurable](https://github.com/firecrawl/firecrawl/pull/5631) — opened 2026-11-07; draft.
 - [firecrawl/firecrawl #5632 — fix(search): preserve news dates with excludeDomains](https://github.com/firecrawl/firecrawl/pull/5632) — opened 2026-11-07.
 - [firecrawl/firecrawl #5803 — fix(python-sdk): align async batch errors and cancellation](https://github.com/firecrawl/firecrawl/pull/5803) — opened 2026-11-17.
+- [Heapy/awesome-kotlin #1294 — Add Pipo to Android Projects](https://github.com/Heapy/awesome-kotlin/pull/1294) — opened 2026-12-13.
+- [abhisheknaiidu/awesome-github-profile-readme #1950 — Add GitHub Wrapped to Tools](https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1950) — opened 2026-12-11.
+- [jetpack-compose/jetpack-compose-awesome #125 — Add Pipo to App Projects](https://github.com/jetpack-compose/jetpack-compose-awesome/pull/125) — opened 2026-12-13.
 
 ## Open fork-side OSS work
 
