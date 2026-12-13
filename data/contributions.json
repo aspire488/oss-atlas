@@ -4,9 +4,9 @@
   "observed_at": "2026-12-13",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
-    "total": 69,
+    "total": 72,
     "merged": 17,
-    "open_upstream": 25,
+    "open_upstream": 28,
     "open_fork": 0,
     "closed": 27
   },
@@ -779,6 +779,39 @@
       "pr": 649,
       "status": "merged",
       "summary": "merged 2026-12-13; adds Pipo to the curated open-source Android apps directory",
+      "source": "github"
+    },
+    {
+      "id": "Heapy/awesome-kotlin#1294",
+      "title": "Heapy/awesome-kotlin #1294 — Add Pipo to Android Projects",
+      "url": "https://github.com/Heapy/awesome-kotlin/pull/1294",
+      "owner": "Heapy",
+      "repository": "awesome-kotlin",
+      "pr": 1294,
+      "status": "open_upstream",
+      "summary": "opened 2026-12-13",
+      "source": "github"
+    },
+    {
+      "id": "abhisheknaiidu/awesome-github-profile-readme#1950",
+      "title": "abhisheknaiidu/awesome-github-profile-readme #1950 — Add GitHub Wrapped to Tools",
+      "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1950",
+      "owner": "abhisheknaiidu",
+      "repository": "awesome-github-profile-readme",
+      "pr": 1950,
+      "status": "open_upstream",
+      "summary": "opened 2026-12-11",
+      "source": "github"
+    },
+    {
+      "id": "jetpack-compose/jetpack-compose-awesome#125",
+      "title": "jetpack-compose/jetpack-compose-awesome #125 — Add Pipo to App Projects",
+      "url": "https://github.com/jetpack-compose/jetpack-compose-awesome/pull/125",
+      "owner": "jetpack-compose",
+      "repository": "jetpack-compose-awesome",
+      "pr": 125,
+      "status": "open_upstream",
+      "summary": "opened 2026-12-13",
       "source": "github"
     }
   ]
