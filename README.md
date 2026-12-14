@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/ci.yml?branch=main&label=BUILD&style=flat-square&logo=githubactions&logoColor=white" alt="Build status"></a>
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/atlas-audit.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/atlas-audit.yml?branch=main&label=LEDGER%20AUDIT&style=flat-square" alt="Ledger audit"></a>
-  <img src="https://img.shields.io/badge/RECORDS-69-171715?style=flat-square" alt="68 tracked records">
+  <img src="https://img.shields.io/badge/RECORDS-72-171715?style=flat-square" alt="72 tracked records">
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@ It follows work beyond the commit: the original problem, implementation, regress
     <th colspan="4" align="left">AUTHORED UPSTREAM PULL REQUESTS</th>
   </tr>
   <tr>
-    <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>69</samp></strong></td>
+    <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>72</samp></strong></td>
     <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>17</samp></strong></td>
-    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>25</samp></strong></td>
+    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>28</samp></strong></td>
     <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>27</samp></strong></td>
   </tr>
   <tr>
-    <td colspan="4"><sub>Snapshot: 13 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
+    <td colspan="4"><sub>Snapshot: 14 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
   </tr>
 </table>
 
