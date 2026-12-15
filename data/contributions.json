@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-13",
+  "observed_at": "2026-12-15",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
     "total": 69,
-    "merged": 17,
-    "open_upstream": 25,
+    "merged": 18,
+    "open_upstream": 24,
     "open_fork": 0,
     "closed": 27
   },
@@ -200,9 +200,10 @@
       "owner": "tysoncung",
       "repository": "ai-platform-aws",
       "pr": 4,
-      "status": "open_upstream",
-      "summary": "",
-      "source": "github"
+      "status": "merged",
+      "summary": "merged 2026-12-15; provider routing precedence fix with regression coverage",
+      "source": "github",
+      "merge_commit": "8fcdfed92adca05d89369c5164dee3f0421acd15"
     },
     {
       "id": "OpenHands/OpenHands#17579",
