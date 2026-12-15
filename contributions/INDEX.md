@@ -22,6 +22,8 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 
 ## Featured merged work
 
+- [tysoncung/ai-platform-aws #4](https://github.com/tysoncung/ai-platform-aws/pull/4) — provider routing specificity: direct Anthropic model matches now take precedence over generic Bedrock Claude routing, with regression coverage; **merged upstream · December 15, 2026**.
+
 - [pcqpcq/open-source-android-apps #649](https://github.com/pcqpcq/open-source-android-apps/pull/649) — added Pipo to the curated Android app directory's Games category; **merged upstream · December 13, 2026**.
 
 - [intellij-powershell #506](https://github.com/intellij-powershell/intellij-powershell/pull/506) — PowerShell executable reparse-point and app execution-alias resolution, with regression coverage; **merged upstream · December 1, 2026**.
