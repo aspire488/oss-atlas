@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/ci.yml?branch=main&label=BUILD&style=flat-square&logo=githubactions&logoColor=white" alt="Build status"></a>
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/atlas-audit.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/atlas-audit.yml?branch=main&label=LEDGER%20AUDIT&style=flat-square" alt="Ledger audit"></a>
-  <img src="https://img.shields.io/badge/RECORDS-70-171715?style=flat-square" alt="69 tracked records">
+  <img src="https://img.shields.io/badge/RECORDS-70-171715?style=flat-square" alt="70 tracked records">
 </p>
 
 <p align="center">
