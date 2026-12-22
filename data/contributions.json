@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-15",
+  "observed_at": "2026-12-22",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
-    "total": 69,
-    "merged": 18,
+    "total": 70,
+    "merged": 19,
     "open_upstream": 24,
     "open_fork": 0,
     "closed": 27
@@ -780,6 +780,17 @@
       "pr": 649,
       "status": "merged",
       "summary": "merged 2026-12-13; adds Pipo to the curated open-source Android apps directory",
+      "source": "github"
+    },
+    {
+      "id": "nishant-Tiwari24/notype#14",
+      "title": "nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log",
+      "url": "https://github.com/nishant-Tiwari24/notype/pull/14",
+      "owner": "nishant-Tiwari24",
+      "repository": "notype",
+      "pr": 14,
+      "status": "merged",
+      "summary": "merged 2026-12-22 into develop; README credits @aspire488 and documents the local Run Log",
       "source": "github"
     }
   ]
