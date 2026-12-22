@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 15, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 22, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -8,11 +8,11 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 18 |
+| Merged upstream | 19 |
 | Open upstream | 24 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
-| **External OSS PRs** | **69** |
+| **External OSS PRs** | **70** |
 
 ## Merged upstream
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4) — merged 2026-12-15; moves explicit Anthropic model matches ahead of generic Bedrock Claude routing and adds regression coverage.
