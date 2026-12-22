@@ -38,7 +38,7 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 - [github-profile-analyzer #30](https://github.com/0xarchit/github-profile-analyzer/pull/30) — evidence-weighted impact scoring
 - [gh-ops #1](https://github.com/aspire488/gh-ops/pull/1) — GitHub Actions CI validation
 
-## Official release recognition
+## Recently merged\n\n- [Notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) — **merged upstream · 22 December 2026** — updated the README to credit new contributors and document the local Run Log (up to 500 runs).\n\n## Official release recognition
 
 - **Microsoft PyRIT v1.2.0 (13 November 2026):** the release's **New Contributors** section explicitly names [@aspire488](https://github.com/aspire488) and links [#2762 — Dataset Summary API](https://github.com/microsoft/PyRIT/pull/2762). [Official release notes](https://github.com/microsoft/PyRIT/releases/tag/v1.2.0) · [evidence record](../research/2026-11-30-pyrit-v1.2.0-release-credit.md).
 
