@@ -74,7 +74,9 @@ It follows work beyond the commit: the original problem, implementation, regress
 
 **Provider routing · AWS AI platform** — [tysoncung/ai-platform-aws #4](https://github.com/tysoncung/ai-platform-aws/pull/4) merged on 15 December 2026, fixing provider precedence so explicit Anthropic Claude models route to Anthropic while generic Claude models remain on Bedrock; regression coverage added.
 
-**Notype · contributor credit and local Run Log documentation** — [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) merged into `develop` on 22 December 2026; README now credits @aspire488 and documents the local Run Log (up to 500 runs). This is documentation and contributor-recognition work.\n\n**Pipo · curated Android app directory** — [pcqpcq/open-source-android-apps #649](https://github.com/pcqpcq/open-source-android-apps/pull/649) merged on 13 December 2026, adding Pipo to the repository's Games category. This is a project-discovery listing, not a code contribution to Pipo itself.
+**Notype · contributor credit and local Run Log documentation** — [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) merged into `develop` on 22 December 2026; README now credits @aspire488 and documents the local Run Log (up to 500 runs). This is documentation and contributor-recognition work.
+
+**Pipo · curated Android app directory** — [pcqpcq/open-source-android-apps #649](https://github.com/pcqpcq/open-source-android-apps/pull/649) merged on 13 December 2026, adding Pipo to the repository's Games category. This is a project-discovery listing, not a code contribution to Pipo itself.
 
 
 <sub>A FEW UPSTREAM OUTCOMES · THE FULL RECORD IS LINKED BELOW</sub>
