@@ -15,6 +15,7 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 | **External OSS PRs** | **70** |
 
 ## Merged upstream
+- [nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log](https://github.com/nishant-Tiwari24/notype/pull/14) — merged 2026-12-22 into `develop`; README credits @aspire488 and documents the local Run Log (up to 500 runs).
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4) — merged 2026-12-15; moves explicit Anthropic model matches ahead of generic Bedrock Claude routing and adds regression coverage.
 - [pcqpcq/open-source-android-apps #649 — Add Pipo to Games](https://github.com/pcqpcq/open-source-android-apps/pull/649) — merged 2026-12-13; Pipo added to the curated open-source Android apps directory.
 - [intellij-powershell/intellij-powershell #506 — Fix/431 resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506) — merged 2026-12-01 after maintainer approval; resolves PowerShell executable reparse points and app execution aliases, with regression coverage.
