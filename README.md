@@ -29,9 +29,9 @@ It follows work beyond the commit: the original problem, implementation, regress
   </tr>
   <tr>
     <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>71</samp></strong></td>
-    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>19</samp></strong></td>
-    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>24</samp></strong></td>
-    <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>27</samp></strong></td>
+    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>20</samp></strong></td>
+    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>23</samp></strong></td>
+    <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>28</samp></strong></td>
   </tr>
   <tr>
     <td colspan="4"><sub>Snapshot: 23 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
@@ -71,6 +71,8 @@ It follows work beyond the commit: the original problem, implementation, regress
 ---
 
 ## 01 — Selected work
+
+**GoalAI · Prediction Intelligence Lab** — [adityamallia7/GoalAI-Score-predictor-26 #1](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) merged on 23 December 2026; added seeded Monte Carlo analysis, model invariant checks, confidence intervals, sensitivity scenarios and stability diagnostics on top of the existing Poisson + Dixon-Coles predictor.
 
 **Provider routing · AWS AI platform** — [tysoncung/ai-platform-aws #4](https://github.com/tysoncung/ai-platform-aws/pull/4) merged on 15 December 2026, fixing provider precedence so explicit Anthropic Claude models route to Anthropic while generic Claude models remain on Bedrock; regression coverage added.
 
