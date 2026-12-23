@@ -22,6 +22,8 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 
 ## Featured merged work
 
+- [adityamallia7/GoalAI-Score-predictor-26 #1](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) — reproducible Prediction Intelligence Lab with seeded Monte Carlo analysis, model invariants, Wilson intervals, sensitivity scenarios and stability diagnostics; **merged upstream · December 23, 2026**.
+
 - [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) — maintainer-verified Run Log retention note, README co-author credit and contributor listing; **merged upstream · December 22, 2026**.\n- [nishant-Tiwari24/notype #2](https://github.com/nishant-Tiwari24/notype/pull/2) — older branch superseded by #14; **closed without merge · December 22, 2026**.
 
 - [tysoncung/ai-platform-aws #4](https://github.com/tysoncung/ai-platform-aws/pull/4) — provider routing specificity: direct Anthropic model matches now take precedence over generic Bedrock Claude routing, with regression coverage; **merged upstream · December 15, 2026**.
