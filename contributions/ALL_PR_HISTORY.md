@@ -12,10 +12,10 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 | Open upstream | 24 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
-| **External OSS PRs** | **70** |
+| **External OSS PRs** | **71** |
 
 ## Merged upstream
-- [nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log](https://github.com/nishant-Tiwari24/notype/pull/14) — merged 2026-12-22 into `develop`; README credits @aspire488 and documents the local Run Log (up to 500 runs).
+- [nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log](https://github.com/nishant-Tiwari24/notype/pull/14) — merged 2026-12-22 into `develop`; maintainer verified the Run Log note against `PipelineHistoryStore` and the 500-run cap; README credits @aspire488 as co-author and lists them under Contributors.
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4) — merged 2026-12-15; moves explicit Anthropic model matches ahead of generic Bedrock Claude routing and adds regression coverage.
 - [pcqpcq/open-source-android-apps #649 — Add Pipo to Games](https://github.com/pcqpcq/open-source-android-apps/pull/649) — merged 2026-12-13; Pipo added to the curated open-source Android apps directory.
 - [intellij-powershell/intellij-powershell #506 — Fix/431 resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506) — merged 2026-12-01 after maintainer approval; resolves PowerShell executable reparse points and app execution aliases, with regression coverage.
@@ -70,7 +70,7 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 No open fork-side PRs against external repositories are recorded in this snapshot.
 
 
-## Closed without merge
+- [nishant-Tiwari24/notype #2 — clarify local Run Log data retention](https://github.com/nishant-Tiwari24/notype/pull/2) — closed without merge 2026-12-22; superseded by the maintainer-verified documentation in #14 because the branch was based on an older `main` and would have restored the obsolete download waitlist.\n\n## Closed without merge
 - [microsoft/PyRIT #3824 — Fix/audio frequency aliasing 3715](https://github.com/microsoft/PyRIT/pull/3824) — closed without merge on 2026-11-05.
 - [topoteretes/cognee #6595 — Fix/sqlite conflict edge UUID bindings v2](https://github.com/topoteretes/cognee/pull/6595) — closed without merge on 2026-11-06.
 - [coder/coder #29668 — deduplicate Unknown AI Gateway clients](https://github.com/coder/coder/pull/29668) — closed without merge on 2026-10-28 (state verified 2026-11-09).
