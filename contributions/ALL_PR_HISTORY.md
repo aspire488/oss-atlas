@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 22, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 23, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -8,13 +8,14 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 19 |
-| Open upstream | 24 |
+| Merged upstream | 20 |
+| Open upstream | 23 |
 | Open fork-side | 0 |
 | Closed without merge | 27 |
 | **External OSS PRs** | **71** |
 
 ## Merged upstream
+- [adityamallia7/GoalAI-Score-predictor-26 #1 — Prediction Intelligence Lab with reproducible Monte Carlo analysis](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) — merged 2026-12-23; adds deterministic seeded Monte Carlo analysis on the existing Poisson + Dixon-Coles model, outcome and scoreline distributions, expected goals, variance, entropy, invariant checks, 95% Wilson intervals, sensitivity scenarios and stability diagnostics; 13 commits, 8 files, 638 additions and 2 deletions.
 - [nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log](https://github.com/nishant-Tiwari24/notype/pull/14) — merged 2026-12-22 into `develop`; maintainer verified the Run Log note against `PipelineHistoryStore` and the 500-run cap; README credits @aspire488 as co-author and lists them under Contributors.
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4) — merged 2026-12-15; moves explicit Anthropic model matches ahead of generic Bedrock Claude routing and adds regression coverage.
 - [pcqpcq/open-source-android-apps #649 — Add Pipo to Games](https://github.com/pcqpcq/open-source-android-apps/pull/649) — merged 2026-12-13; Pipo added to the curated open-source Android apps directory.
@@ -55,7 +56,6 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [mvt-project/mvt #939 — STIX indicator equals](https://github.com/mvt-project/mvt/pull/939)
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4)
 - [OpenHands/OpenHands #17579 — align condenser max size with agent-server minimum](https://github.com/OpenHands/OpenHands/pull/17579) — still open; latest CI passed after review fixes
-- [adityamallia7/GoalAI-Score-predictor-26 #1 — reproducible Monte Carlo prediction analysis](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1)
 - [NousResearch/hermes-agent #148890 — fix(doctor): avoid false dead-IPv6 diagnosis behind HTTPS proxies](https://github.com/NousResearch/hermes-agent/pull/148890) — opened 2026-11-04.
 - [NousResearch/hermes-agent #149418 — fix(mcp): align hosted OAuth client metadata origins](https://github.com/NousResearch/hermes-agent/pull/149418) — opened 2026-11-05.
 - [cloudflare/quiche #2867 — fix(http09): resume partially written request lines](https://github.com/cloudflare/quiche/pull/2867) — opened 2026-11-04.
