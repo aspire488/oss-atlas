@@ -792,6 +792,17 @@
       "status": "merged",
       "summary": "merged 2026-12-22 into develop; maintainer verified the Run Log note against PipelineHistoryStore and the 500-run cap; README credits @aspire488 as co-author and lists them under Contributors",
       "source": "github"
+    },
+    {
+      "id": "nishant-Tiwari24/notype#2",
+      "title": "nishant-Tiwari24/notype #2 — clarify local Run Log data retention",
+      "url": "https://github.com/nishant-Tiwari24/notype/pull/2",
+      "owner": "nishant-Tiwari24",
+      "repository": "notype",
+      "pr": 2,
+      "status": "closed",
+      "summary": "closed without merge 2026-12-22; superseded by maintainer-verified documentation in #14 because this branch was based on an older main and would have restored the obsolete download waitlist",
+      "source": "github"
     }
   ]
 }
