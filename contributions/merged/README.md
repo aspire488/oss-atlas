@@ -13,3 +13,5 @@ Upstream contributions that GitHub reports as merged.
 The exhaustive authored history remains in [../ALL_PR_HISTORY.md](../ALL_PR_HISTORY.md).
 
 **Rule:** only upstream GitHub merge state establishes a merge.
+
+- [GoalAI Prediction Intelligence Lab](goalai-prediction-intelligence-lab.md) — reproducible Monte Carlo analysis and model robustness tooling; merged 2026-12-23.
