@@ -22,7 +22,7 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 
 ## Featured merged work
 
-- [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) — README contributor credit and local Run Log documentation (up to 500 runs); **merged upstream · December 22, 2026**.
+- [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) — maintainer-verified Run Log retention note, README co-author credit and contributor listing; **merged upstream · December 22, 2026**.\n- [nishant-Tiwari24/notype #2](https://github.com/nishant-Tiwari24/notype/pull/2) — older branch superseded by #14; **closed without merge · December 22, 2026**.
 
 - [tysoncung/ai-platform-aws #4](https://github.com/tysoncung/ai-platform-aws/pull/4) — provider routing specificity: direct Anthropic model matches now take precedence over generic Bedrock Claude routing, with regression coverage; **merged upstream · December 15, 2026**.
 
