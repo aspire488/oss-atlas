@@ -22,6 +22,9 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 
 ## Featured merged work
 
+- [adityamallia7/sawaari #1](https://github.com/adityamallia7/sawaari/pull/1) — non-destructive, rerunnable database setup; **merged upstream · December 23, 2026**.
+- [adityamallia7/sawaari #2](https://github.com/adityamallia7/sawaari/pull/2) — mocked map-helper regression tests and GitHub Actions CI; **merged upstream · December 23, 2026**.
+- [adityamallia7/sawaari #3](https://github.com/adityamallia7/sawaari/pull/3) — receipt and vehicle-asset regression tests; **merged upstream · December 23, 2026**.
 - [adityamallia7/GoalAI-Score-predictor-26 #1](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) — reproducible Prediction Intelligence Lab with seeded Monte Carlo analysis, model invariants, Wilson intervals, sensitivity scenarios and stability diagnostics; **merged upstream · December 23, 2026**.
 
 - [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) — maintainer-verified Run Log retention note, README co-author credit and contributor listing; **merged upstream · December 22, 2026**.\n- [nishant-Tiwari24/notype #2](https://github.com/nishant-Tiwari24/notype/pull/2) — older branch superseded by #14; **closed without merge · December 22, 2026**.
