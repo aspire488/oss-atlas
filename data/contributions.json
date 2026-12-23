@@ -5,8 +5,8 @@
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
     "total": 71,
-    "merged": 19,
-    "open_upstream": 24,
+    "merged": 20,
+    "open_upstream": 23,
     "open_fork": 0,
     "closed": 28
   },
@@ -235,8 +235,8 @@
       "owner": "adityamallia7",
       "repository": "GoalAI-Score-predictor-26",
       "pr": 1,
-      "status": "open_upstream",
-      "summary": "",
+      "status": "merged",
+      "summary": "merged 2026-12-23; adds a deterministic Monte Carlo Prediction Intelligence Lab on the existing Poisson + Dixon-Coles model, outcome and scoreline distributions, expected goals, variance, entropy, model invariants, reproducibility checks, Wilson confidence intervals, sensitivity scenarios, and stability diagnostics; 13 commits, 8 files, 638 additions, 2 deletions",
       "source": "github"
     },
     {
