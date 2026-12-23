@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/ci.yml?branch=main&label=BUILD&style=flat-square&logo=githubactions&logoColor=white" alt="Build status"></a>
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/atlas-audit.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/atlas-audit.yml?branch=main&label=LEDGER%20AUDIT&style=flat-square" alt="Ledger audit"></a>
-  <img src="https://img.shields.io/badge/RECORDS-71-171715?style=flat-square" alt="71 tracked records">
+  <img src="https://img.shields.io/badge/RECORDS-74-171715?style=flat-square" alt="71 tracked records">
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@ It follows work beyond the commit: the original problem, implementation, regress
     <th colspan="4" align="left">AUTHORED UPSTREAM PULL REQUESTS</th>
   </tr>
   <tr>
-    <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>71</samp></strong></td>
-    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>20</samp></strong></td>
+    <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>74</samp></strong></td>
+    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>23</samp></strong></td>
     <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>23</samp></strong></td>
     <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>28</samp></strong></td>
   </tr>
@@ -71,6 +71,8 @@ It follows work beyond the commit: the original problem, implementation, regress
 ---
 
 ## 01 — Selected work
+
+**Sawaari · three upstream merges** — [#1](https://github.com/adityamallia7/sawaari/pull/1) made database setup non-destructive; [#2](https://github.com/adityamallia7/sawaari/pull/2) added mocked map-helper tests and CI; [#3](https://github.com/adityamallia7/sawaari/pull/3) added receipt and vehicle-asset regression tests. All three merged on 23 December 2026.
 
 **GoalAI · Prediction Intelligence Lab** — [adityamallia7/GoalAI-Score-predictor-26 #1](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) merged on 23 December 2026; added seeded Monte Carlo analysis, model invariant checks, confidence intervals, sensitivity scenarios and stability diagnostics on top of the existing Poisson + Dixon-Coles predictor.
 
