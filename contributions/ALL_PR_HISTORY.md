@@ -8,13 +8,16 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 20 |
+| Merged upstream | 23 |
 | Open upstream | 23 |
 | Open fork-side | 0 |
-| Closed without merge | 27 |
-| **External OSS PRs** | **71** |
+| Closed without merge | 28 |
+| **External OSS PRs** | **74** |
 
 ## Merged upstream
+- [adityamallia7/sawaari #1 — Make database setup non-destructive](https://github.com/adityamallia7/sawaari/pull/1) — merged 2026-12-23; prevents destructive database resets and makes setup rerunnable.
+- [adityamallia7/sawaari #2 — Test/maps helper ci](https://github.com/adityamallia7/sawaari/pull/2) — merged 2026-12-23; adds mocked map-helper tests and GitHub Actions CI.
+- [adityamallia7/sawaari #3 — Test/receipt and asset regressions](https://github.com/adityamallia7/sawaari/pull/3) — merged 2026-12-23; adds receipt and vehicle-asset regression tests.
 - [adityamallia7/GoalAI-Score-predictor-26 #1 — Prediction Intelligence Lab with reproducible Monte Carlo analysis](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) — merged 2026-12-23; adds deterministic seeded Monte Carlo analysis on the existing Poisson + Dixon-Coles model, outcome and scoreline distributions, expected goals, variance, entropy, invariant checks, 95% Wilson intervals, sensitivity scenarios and stability diagnostics; 13 commits, 8 files, 638 additions and 2 deletions.
 - [nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log](https://github.com/nishant-Tiwari24/notype/pull/14) — merged 2026-12-22 into `develop`; maintainer verified the Run Log note against `PipelineHistoryStore` and the 500-run cap; README credits @aspire488 as co-author and lists them under Contributors.
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4) — merged 2026-12-15; moves explicit Anthropic model matches ahead of generic Bedrock Claude routing and adds regression coverage.
