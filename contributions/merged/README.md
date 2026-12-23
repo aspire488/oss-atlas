@@ -1,5 +1,10 @@
 # Merged Contributions
 
+## Sawaari · 23 December 2026
+- [#1 — Make database setup non-destructive](https://github.com/adityamallia7/sawaari/pull/1)
+- [#2 — Test/maps helper ci](https://github.com/adityamallia7/sawaari/pull/2)
+- [#3 — Test/receipt and asset regressions](https://github.com/adityamallia7/sawaari/pull/3)
+
 Upstream contributions that GitHub reports as merged.
 
 ## Featured
