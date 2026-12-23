@@ -4,8 +4,8 @@
   "observed_at": "2026-12-23",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
-    "total": 71,
-    "merged": 20,
+    "total": 74,
+    "merged": 23,
     "open_upstream": 23,
     "open_fork": 0,
     "closed": 28
@@ -802,6 +802,39 @@
       "pr": 2,
       "status": "closed",
       "summary": "closed without merge 2026-12-22; superseded by maintainer-verified documentation in #14 because this branch was based on an older main and would have restored the obsolete download waitlist",
+      "source": "github"
+    },
+    {
+      "id": "adityamallia7/sawaari#1",
+      "title": "adityamallia7/sawaari #1 — Make database setup non-destructive",
+      "url": "https://github.com/adityamallia7/sawaari/pull/1",
+      "owner": "adityamallia7",
+      "repository": "sawaari",
+      "pr": 1,
+      "status": "merged",
+      "summary": "merged 2026-12-23; changes database setup to avoid destructive drops, creates database and tables only when absent, and uses INSERT IGNORE for demo seed rows; static SQL review completed, live MySQL integration testing pending",
+      "source": "github"
+    },
+    {
+      "id": "adityamallia7/sawaari#2",
+      "title": "adityamallia7/sawaari #2 — Test/maps helper ci",
+      "url": "https://github.com/adityamallia7/sawaari/pull/2",
+      "owner": "adityamallia7",
+      "repository": "sawaari",
+      "pr": 2,
+      "status": "merged",
+      "summary": "merged 2026-12-23; adds deterministic mocked pytest coverage for Nominatim search, OSRM routing and Folium rendering, development dependencies, README test instructions and GitHub Actions CI; tests were authored but had not been executed before merge",
+      "source": "github"
+    },
+    {
+      "id": "adityamallia7/sawaari#3",
+      "title": "adityamallia7/sawaari #3 — Test/receipt and asset regressions",
+      "url": "https://github.com/adityamallia7/sawaari/pull/3",
+      "owner": "adityamallia7",
+      "repository": "sawaari",
+      "pr": 3,
+      "status": "merged",
+      "summary": "merged 2026-12-23; adds regression coverage for colour normalization, vehicle image validation, invalid vehicle types, receipt generation and HTML escaping of user-controlled receipt text; tests were authored but had not been executed before merge",
       "source": "github"
     }
   ]
