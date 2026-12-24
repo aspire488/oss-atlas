@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/ci.yml?branch=main&label=BUILD&style=flat-square&logo=githubactions&logoColor=white" alt="Build status"></a>
   <a href="https://github.com/aspire488/oss-atlas/actions/workflows/atlas-audit.yml"><img src="https://img.shields.io/github/actions/workflow/status/aspire488/oss-atlas/atlas-audit.yml?branch=main&label=LEDGER%20AUDIT&style=flat-square" alt="Ledger audit"></a>
-  <img src="https://img.shields.io/badge/RECORDS-74-171715?style=flat-square" alt="71 tracked records">
+  <img src="https://img.shields.io/badge/RECORDS-76-171715?style=flat-square" alt="76 tracked records">
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@ It follows work beyond the commit: the original problem, implementation, regress
     <th colspan="4" align="left">AUTHORED UPSTREAM PULL REQUESTS</th>
   </tr>
   <tr>
-    <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>74</samp></strong></td>
-    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>23</samp></strong></td>
-    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>23</samp></strong></td>
+    <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>76</samp></strong></td>
+    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>22</samp></strong></td>
+    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>26</samp></strong></td>
     <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>28</samp></strong></td>
   </tr>
   <tr>
-    <td colspan="4"><sub>Snapshot: 23 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
+    <td colspan="4"><sub>Snapshot: 24 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
   </tr>
 </table>
 
@@ -78,7 +78,7 @@ It follows work beyond the commit: the original problem, implementation, regress
 
 **Provider routing · AWS AI platform** — [tysoncung/ai-platform-aws #4](https://github.com/tysoncung/ai-platform-aws/pull/4) merged on 15 December 2026, fixing provider precedence so explicit Anthropic Claude models route to Anthropic while generic Claude models remain on Bedrock; regression coverage added.
 
-**Notype · contributor credit and local Run Log documentation** — [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14) merged into `develop` on 22 December 2026; the maintainer verified the Run Log note against `PipelineHistoryStore` and the 500-run cap; the README credits @aspire488 as co-author and lists them under Contributors. PR #2 was closed because its older base would have restored the obsolete download waitlist. This is documentation and contributor-recognition work.
+**Notype · contributor credit and local Run Log documentation** — the maintainer's own [nishant-Tiwari24/notype #14](https://github.com/nishant-Tiwari24/notype/pull/14), with @aspire488 as co-author, merged into `develop` on 22 December 2026, so it is not in the authored-PR totals; the maintainer verified the Run Log note against `PipelineHistoryStore` and the 500-run cap; the README credits @aspire488 as co-author and lists them under Contributors. PR #2 was closed because its older base would have restored the obsolete download waitlist. This is documentation and contributor-recognition work.
 
 **Pipo · curated Android app directory** — [pcqpcq/open-source-android-apps #649](https://github.com/pcqpcq/open-source-android-apps/pull/649) merged on 13 December 2026, adding Pipo to the repository's Games category. This is a project-discovery listing, not a code contribution to Pipo itself.
 

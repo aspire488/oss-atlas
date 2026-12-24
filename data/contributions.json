@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-23",
+  "observed_at": "2026-12-24",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
-    "total": 74,
-    "merged": 23,
-    "open_upstream": 23,
+    "total": 76,
+    "merged": 22,
+    "open_upstream": 26,
     "open_fork": 0,
     "closed": 28
   },
@@ -783,17 +783,6 @@
       "source": "github"
     },
     {
-      "id": "nishant-Tiwari24/notype#14",
-      "title": "nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log",
-      "url": "https://github.com/nishant-Tiwari24/notype/pull/14",
-      "owner": "nishant-Tiwari24",
-      "repository": "notype",
-      "pr": 14,
-      "status": "merged",
-      "summary": "merged 2026-12-22 into develop; maintainer verified the Run Log note against PipelineHistoryStore and the 500-run cap; README credits @aspire488 as co-author and lists them under Contributors",
-      "source": "github"
-    },
-    {
       "id": "nishant-Tiwari24/notype#2",
       "title": "nishant-Tiwari24/notype #2 — clarify local Run Log data retention",
       "url": "https://github.com/nishant-Tiwari24/notype/pull/2",
@@ -835,6 +824,39 @@
       "pr": 3,
       "status": "merged",
       "summary": "merged 2026-12-23; adds regression coverage for colour normalization, vehicle image validation, invalid vehicle types, receipt generation and HTML escaping of user-controlled receipt text; tests were authored but had not been executed before merge",
+      "source": "github"
+    },
+    {
+      "id": "Heapy/awesome-kotlin#1294",
+      "title": "Heapy/awesome-kotlin #1294 — Add Pipo to Android Projects",
+      "url": "https://github.com/Heapy/awesome-kotlin/pull/1294",
+      "owner": "Heapy",
+      "repository": "awesome-kotlin",
+      "pr": 1294,
+      "status": "open_upstream",
+      "summary": "opened 2026-12-13",
+      "source": "github"
+    },
+    {
+      "id": "abhisheknaiidu/awesome-github-profile-readme#1950",
+      "title": "abhisheknaiidu/awesome-github-profile-readme #1950 — Add GitHub Wrapped to Tools",
+      "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1950",
+      "owner": "abhisheknaiidu",
+      "repository": "awesome-github-profile-readme",
+      "pr": 1950,
+      "status": "open_upstream",
+      "summary": "opened 2026-12-11",
+      "source": "github"
+    },
+    {
+      "id": "jetpack-compose/jetpack-compose-awesome#125",
+      "title": "jetpack-compose/jetpack-compose-awesome #125 — Add Pipo to App Projects",
+      "url": "https://github.com/jetpack-compose/jetpack-compose-awesome/pull/125",
+      "owner": "jetpack-compose",
+      "repository": "jetpack-compose-awesome",
+      "pr": 125,
+      "status": "open_upstream",
+      "summary": "opened 2026-12-13",
       "source": "github"
     }
   ]

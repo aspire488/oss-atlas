@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 23, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 24, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -8,18 +8,17 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 23 |
-| Open upstream | 23 |
+| Merged upstream | 22 |
+| Open upstream | 26 |
 | Open fork-side | 0 |
 | Closed without merge | 28 |
-| **External OSS PRs** | **74** |
+| **External OSS PRs** | **76** |
 
 ## Merged upstream
 - [adityamallia7/sawaari #1 — Make database setup non-destructive](https://github.com/adityamallia7/sawaari/pull/1) — merged 2026-12-23; prevents destructive database resets and makes setup rerunnable.
 - [adityamallia7/sawaari #2 — Test/maps helper ci](https://github.com/adityamallia7/sawaari/pull/2) — merged 2026-12-23; adds mocked map-helper tests and GitHub Actions CI.
 - [adityamallia7/sawaari #3 — Test/receipt and asset regressions](https://github.com/adityamallia7/sawaari/pull/3) — merged 2026-12-23; adds receipt and vehicle-asset regression tests.
 - [adityamallia7/GoalAI-Score-predictor-26 #1 — Prediction Intelligence Lab with reproducible Monte Carlo analysis](https://github.com/adityamallia7/GoalAI-Score-predictor-26/pull/1) — merged 2026-12-23; adds deterministic seeded Monte Carlo analysis on the existing Poisson + Dixon-Coles model, outcome and scoreline distributions, expected goals, variance, entropy, invariant checks, 95% Wilson intervals, sensitivity scenarios and stability diagnostics; 13 commits, 8 files, 638 additions and 2 deletions.
-- [nishant-Tiwari24/notype #14 — credit new contributors and document the local Run Log](https://github.com/nishant-Tiwari24/notype/pull/14) — merged 2026-12-22 into `develop`; maintainer verified the Run Log note against `PipelineHistoryStore` and the 500-run cap; README credits @aspire488 as co-author and lists them under Contributors.
 - [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4) — merged 2026-12-15; moves explicit Anthropic model matches ahead of generic Bedrock Claude routing and adds regression coverage.
 - [pcqpcq/open-source-android-apps #649 — Add Pipo to Games](https://github.com/pcqpcq/open-source-android-apps/pull/649) — merged 2026-12-13; Pipo added to the curated open-source Android apps directory.
 - [intellij-powershell/intellij-powershell #506 — Fix/431 resolve pwsh reparse point](https://github.com/intellij-powershell/intellij-powershell/pull/506) — merged 2026-12-01 after maintainer approval; resolves PowerShell executable reparse points and app execution aliases, with regression coverage.
@@ -57,7 +56,6 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [cloudflare/quiche #2758 — verify peers with a custom CA](https://github.com/cloudflare/quiche/pull/2758)
 - [risingwavelabs/risingwave #27181 — inspect correlated refs in LogicalValues](https://github.com/risingwavelabs/risingwave/pull/27181)
 - [mvt-project/mvt #939 — STIX indicator equals](https://github.com/mvt-project/mvt/pull/939)
-- [tysoncung/ai-platform-aws #4 — provider routing specificity](https://github.com/tysoncung/ai-platform-aws/pull/4)
 - [OpenHands/OpenHands #17579 — align condenser max size with agent-server minimum](https://github.com/OpenHands/OpenHands/pull/17579) — still open; latest CI passed after review fixes
 - [NousResearch/hermes-agent #148890 — fix(doctor): avoid false dead-IPv6 diagnosis behind HTTPS proxies](https://github.com/NousResearch/hermes-agent/pull/148890) — opened 2026-11-04.
 - [NousResearch/hermes-agent #149418 — fix(mcp): align hosted OAuth client metadata origins](https://github.com/NousResearch/hermes-agent/pull/149418) — opened 2026-11-05.
@@ -67,13 +65,18 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 - [firecrawl/firecrawl #5631 — feat(map): make sitemap file limit configurable](https://github.com/firecrawl/firecrawl/pull/5631) — opened 2026-11-07; draft.
 - [firecrawl/firecrawl #5632 — fix(search): preserve news dates with excludeDomains](https://github.com/firecrawl/firecrawl/pull/5632) — opened 2026-11-07.
 - [firecrawl/firecrawl #5803 — fix(python-sdk): align async batch errors and cancellation](https://github.com/firecrawl/firecrawl/pull/5803) — opened 2026-11-17.
+- [Heapy/awesome-kotlin #1294 — Add Pipo to Android Projects](https://github.com/Heapy/awesome-kotlin/pull/1294) — opened 2026-12-13.
+- [abhisheknaiidu/awesome-github-profile-readme #1950 — Add GitHub Wrapped to Tools](https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1950) — opened 2026-12-11.
+- [jetpack-compose/jetpack-compose-awesome #125 — Add Pipo to App Projects](https://github.com/jetpack-compose/jetpack-compose-awesome/pull/125) — opened 2026-12-13.
 
 ## Open fork-side OSS work
 
 No open fork-side PRs against external repositories are recorded in this snapshot.
 
 
-- [nishant-Tiwari24/notype #2 — clarify local Run Log data retention](https://github.com/nishant-Tiwari24/notype/pull/2) — closed without merge 2026-12-22; superseded by the maintainer-verified documentation in #14 because the branch was based on an older `main` and would have restored the obsolete download waitlist.\n\n## Closed without merge
+## Closed without merge
+
+- [nishant-Tiwari24/notype #2 — clarify local Run Log data retention](https://github.com/nishant-Tiwari24/notype/pull/2) — closed without merge 2026-12-22; superseded by the maintainer-verified documentation in #14 because the branch was based on an older `main` and would have restored the obsolete download waitlist.
 - [microsoft/PyRIT #3824 — Fix/audio frequency aliasing 3715](https://github.com/microsoft/PyRIT/pull/3824) — closed without merge on 2026-11-05.
 - [topoteretes/cognee #6595 — Fix/sqlite conflict edge UUID bindings v2](https://github.com/topoteretes/cognee/pull/6595) — closed without merge on 2026-11-06.
 - [coder/coder #29668 — deduplicate Unknown AI Gateway clients](https://github.com/coder/coder/pull/29668) — closed without merge on 2026-10-28 (state verified 2026-11-09).

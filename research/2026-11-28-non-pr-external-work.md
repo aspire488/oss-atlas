@@ -29,6 +29,13 @@
 - **Support handoff:** OpenAI Support case 15670816. Branch tip `0be04a1661dc1e74351bdc054f4481dbf9bf1d94`; commits `5c6cd164dc064966acc69febfb80b81df5a23b1e` and `0be04a1661dc1e74351bdc054f4481dbf9bf1d94`. [Unified patch](https://github.com/aspire488/openai-agents-python/compare/main...fix/4864-clear-compaction-response-state.patch).
 - **Boundary:** Support said it would forward the patch to the appropriate internal team / maintainers. This is not evidence of acceptance or implementation.
 
+### Notype — co-authored Run Log documentation (#14)
+
+- **Project:** nishant-Tiwari24/notype
+- **PR:** [#14](https://github.com/nishant-Tiwari24/notype/pull/14), opened and merged by the maintainer on December 22, 2026
+- **Contribution:** The privacy note on the local Run Log from Joel's closed [#2](https://github.com/nishant-Tiwari24/notype/pull/2). The maintainer checked it against the code, carried it over and credited @aspire488 as co-author and contributor.
+- **Boundary:** Joel did not author this PR, so it is not counted as one of his merged PRs.
+
 ## External adoption of Joel's own work
 
 ### Pipo 3D world — selected for XERJ Corpus Hub
