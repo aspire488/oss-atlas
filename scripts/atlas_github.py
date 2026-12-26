@@ -70,7 +70,7 @@ def fetch_authored_prs(get) -> list[dict]:
     items: list[dict] = []
     total = None
     for page in range(1, 11):  # Search API serves at most 1000 results.
-        data = get("/search/issues", {"q": SEARCH, "per_page": "100", "page": str(page)})
+        data = get("/search/issues", {"q": SEARCH, "per_page": "100", "sort": "created", "order": "asc", "page": str(page)})
         if data.get("incomplete_results") or "items" not in data:
             raise ApiError(f"GitHub search returned incomplete data on page {page}.")
         total = data["total_count"]
