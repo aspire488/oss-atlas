@@ -29,12 +29,12 @@ It follows work beyond the commit: the original problem, implementation, regress
   </tr>
   <tr>
     <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>76</samp></strong></td>
-    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>22</samp></strong></td>
-    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>26</samp></strong></td>
-    <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>28</samp></strong></td>
+    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>23</samp></strong></td>
+    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>22</samp></strong></td>
+    <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>31</samp></strong></td>
   </tr>
   <tr>
-    <td colspan="4"><sub>Snapshot: 24 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
+    <td colspan="4"><sub>Snapshot: 26 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
   </tr>
 </table>
 
@@ -71,6 +71,8 @@ It follows work beyond the commit: the original problem, implementation, regress
 ---
 
 ## 01 — Selected work
+
+**icalendar · recurrence intervals** — [PyCalendar/icalendar #2066](https://github.com/PyCalendar/icalendar/pull/2066) merged on 26 December 2026; adds an `interval` property to `vRecur` recurrence rules, with regression tests.
 
 **Sawaari · three upstream merges** — [#1](https://github.com/adityamallia7/sawaari/pull/1) made database setup non-destructive; [#2](https://github.com/adityamallia7/sawaari/pull/2) added mocked map-helper tests and CI; [#3](https://github.com/adityamallia7/sawaari/pull/3) added receipt and vehicle-asset regression tests. All three merged on 23 December 2026.
 

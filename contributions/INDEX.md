@@ -22,6 +22,7 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 
 ## Featured merged work
 
+- [PyCalendar/icalendar #2066](https://github.com/PyCalendar/icalendar/pull/2066) — adds an `interval` property to `vRecur` recurrence rules; **merged upstream · December 26, 2026**.
 - [adityamallia7/sawaari #1](https://github.com/adityamallia7/sawaari/pull/1) — non-destructive, rerunnable database setup; **merged upstream · December 23, 2026**.
 - [adityamallia7/sawaari #2](https://github.com/adityamallia7/sawaari/pull/2) — mocked map-helper regression tests and GitHub Actions CI; **merged upstream · December 23, 2026**.
 - [adityamallia7/sawaari #3](https://github.com/adityamallia7/sawaari/pull/3) — receipt and vehicle-asset regression tests; **merged upstream · December 23, 2026**.
@@ -53,10 +54,10 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 - [Hermes Agent #134658](https://github.com/NousResearch/hermes-agent/pull/134658) — **open upstream** — fixes type-only imports for session source types under `verbatimModuleSyntax`.
 - [Microsoft PyRIT #3429](https://github.com/microsoft/PyRIT/pull/3429) — **merged upstream · October 26, 2026** — adds XXE output-scorer detection for external XInclude resources. Merge commit [`0735f4c1`](https://github.com/microsoft/PyRIT/commit/0735f4c1077db4b3042495bb821fa33a625482a5); full suite was not run locally.
 - [cmux #21749](https://github.com/manaflow-ai/cmux/pull/21749) — **open upstream** — OpenCode database snapshot sidecar/missing-file tests; native macOS/Xcode validation pending.
-- [Inspect AI #5675](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5675) — **open upstream · draft** — preserve eval-level errors during streamed log conversion; maintainer requires local `make check`, `make test`, and independent agent-review disclosure
+- [Inspect AI #5675](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5675) — **closed without merge · December 26, 2026** — superseded by upstream #5704
 - [Inspect AI #5670](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5670) — **merged upstream · October 4, 2026**
-- [Inspect AI #5671](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5671) — **open upstream · draft**; local checks and agent-review disclosure pending
-- [Inspect AI #5672](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) — **open upstream · draft**; narrowed to cached-read token accounting after maintainer feedback; local checks and agent-review disclosure pending
+- [Inspect AI #5671](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5671) — **closed without merge · December 26, 2026** — superseded by upstream #5652
+- [Inspect AI #5672](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) — **open upstream · ready for review**; narrowed to cached-read token accounting after maintainer feedback; full build passed on the fork
 - [Microsoft PyRIT #2976](https://github.com/microsoft/PyRIT/pull/2976) — **merged upstream · October 6, 2026** — preserves word-selection parameters in `StringJoinConverter` identifiers.
 - [NousResearch Hermes Agent #127233](https://github.com/NousResearch/hermes-agent/pull/127233) — **closed without merge** (duplicate of #122824)
 - [Hermes Agent #135229](https://github.com/NousResearch/hermes-agent/pull/135229) — **closed without merge**

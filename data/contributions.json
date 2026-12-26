@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-24",
+  "observed_at": "2026-12-26",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
     "total": 76,
-    "merged": 22,
-    "open_upstream": 26,
+    "merged": 23,
+    "open_upstream": 22,
     "open_fork": 0,
-    "closed": 28
+    "closed": 31
   },
   "contributions": [
     {
@@ -347,8 +347,8 @@
       "owner": "NVIDIA",
       "repository": "garak",
       "pr": 2234,
-      "status": "open_upstream",
-      "summary": "",
+      "status": "closed",
+      "summary": "closed without merge; state verified 2026-12-26",
       "source": "github"
     },
     {
@@ -392,7 +392,7 @@
       "repository": "icalendar",
       "pr": 1835,
       "status": "open_upstream",
-      "summary": "open upstream; rebased onto upstream main 2026-11-01 (base 02a7754, head fdc741d); mergeable with no conflicts; Ruff passed; overall status pending",
+      "summary": "open; latest `main` merged in on 2026-12-26; requested `normalize_pytz` change made; awaiting re-review",
       "source": "github"
     },
     {
@@ -447,8 +447,8 @@
       "owner": "UKGovernmentBEIS",
       "repository": "inspect_ai",
       "pr": 5675,
-      "status": "open_upstream",
-      "summary": "open upstream draft; fixes #5639; maintainer requested PR template, local make check/make test, and independent agent-review disclosure",
+      "status": "closed",
+      "summary": "closed without merge on 2026-12-26; superseded by upstream #5704, already in `main`",
       "source": "github"
     },
     {
@@ -469,8 +469,8 @@
       "owner": "UKGovernmentBEIS",
       "repository": "inspect_ai",
       "pr": 5671,
-      "status": "open_upstream",
-      "summary": "open upstream draft; maintainer requested PR template, local make check/make test, and independent agent-review disclosure",
+      "status": "closed",
+      "summary": "closed without merge on 2026-12-26; superseded by upstream #5652, already in `main`",
       "source": "github"
     },
     {
@@ -481,7 +481,7 @@
       "repository": "inspect_ai",
       "pr": 5672,
       "status": "open_upstream",
-      "summary": "open upstream draft; narrowed to cached-read input token accounting only after maintainer feedback; cache-write mapping excluded; local checks and independent agent-review disclosure pending",
+      "summary": "ready for review since 2026-12-26; narrowed to cached-read accounting after maintainer feedback; full build passed on the fork",
       "source": "github"
     },
     {
@@ -657,8 +657,8 @@
       "owner": "PyCalendar",
       "repository": "icalendar",
       "pr": 2066,
-      "status": "open_upstream",
-      "summary": "opened 2026-11-06",
+      "status": "merged",
+      "summary": "merged 2026-12-26; adds an `interval` property to `vRecur` recurrence rules",
       "source": "github"
     },
     {

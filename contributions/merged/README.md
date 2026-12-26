@@ -1,5 +1,8 @@
 # Merged Contributions
 
+## icalendar · 26 December 2026
+- [#2066 — feat(recur): add interval property accessor](https://github.com/PyCalendar/icalendar/pull/2066)
+
 ## Sawaari · 23 December 2026
 - [#1 — Make database setup non-destructive](https://github.com/adityamallia7/sawaari/pull/1)
 - [#2 — Test/maps helper ci](https://github.com/adityamallia7/sawaari/pull/2)
