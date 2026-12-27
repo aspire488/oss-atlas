@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 26, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 27, 2026.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -8,13 +8,14 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 | Status | Count |
 |---|---:|
-| Merged upstream | 23 |
-| Open upstream | 22 |
+| Merged upstream | 24 |
+| Open upstream | 21 |
 | Open fork-side | 0 |
 | Closed without merge | 31 |
 | **External OSS PRs** | **76** |
 
 ## Merged upstream
+- [UKGovernmentBEIS/inspect_ai #5672 — count cached prompt tokens in Responses and Gemini usage](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) — approved by @dragonstyle and merged into `main` on 2026-12-27; fixes cached-input token accounting in both provider bridges, adds regression coverage, and passed the full-build workflow on the contributor fork.
 - [adityamallia7/sawaari #1 — Make database setup non-destructive](https://github.com/adityamallia7/sawaari/pull/1) — merged 2026-12-23; prevents destructive database resets and makes setup rerunnable.
 - [adityamallia7/sawaari #2 — Test/maps helper ci](https://github.com/adityamallia7/sawaari/pull/2) — merged 2026-12-23; adds mocked map-helper tests and GitHub Actions CI.
 - [adityamallia7/sawaari #3 — Test/receipt and asset regressions](https://github.com/adityamallia7/sawaari/pull/3) — merged 2026-12-23; adds receipt and vehicle-asset regression tests.
@@ -45,7 +46,7 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 - [manaflow-ai/cmux #21749 — OpenCode database snapshot sidecar tests](https://github.com/manaflow-ai/cmux/pull/21749) — open upstream PR; native macOS/Xcode tests and requested CLA signature remain pending.
 - [NousResearch/hermes-agent #134658 — use type-only imports for session source types](https://github.com/NousResearch/hermes-agent/pull/134658) — fixes #134632.
-- [UKGovernmentBEIS/inspect_ai #5672 — preserve cached input tokens across provider bridges](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) — ready for review since 2026-12-26; narrowed to cached-read accounting after maintainer feedback; full build passed on the fork.
+
 - [NousResearch/hermes-agent #123846 — fix(batch): accept Fire tuple args and numeric run names](https://github.com/NousResearch/hermes-agent/pull/123846)
 - [NousResearch/hermes-agent #123850 — fix(batch): keep tool-search bridge trajectories](https://github.com/NousResearch/hermes-agent/pull/123850)
 - [Younesfdj/gitfut #125 — Fix/active years from contributions](https://github.com/Younesfdj/gitfut/pull/125)
