@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-26",
+  "observed_at": "2026-12-27",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
     "total": 76,
-    "merged": 23,
-    "open_upstream": 22,
+    "merged": 24,
+    "open_upstream": 21,
     "open_fork": 0,
     "closed": 31
   },
@@ -480,8 +480,8 @@
       "owner": "UKGovernmentBEIS",
       "repository": "inspect_ai",
       "pr": 5672,
-      "status": "open_upstream",
-      "summary": "ready for review since 2026-12-26; narrowed to cached-read accounting after maintainer feedback; full build passed on the fork",
+      "status": "merged",
+      "summary": "merged 2026-12-27; approved by @dragonstyle; fixes cached prompt-token accounting in OpenAI Responses and Gemini bridges",
       "source": "github"
     },
     {
