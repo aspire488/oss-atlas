@@ -29,12 +29,12 @@ It follows work beyond the commit: the original problem, implementation, regress
   </tr>
   <tr>
     <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>76</samp></strong></td>
-    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>23</samp></strong></td>
-    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>22</samp></strong></td>
+    <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>24</samp></strong></td>
+    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>21</samp></strong></td>
     <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>31</samp></strong></td>
   </tr>
   <tr>
-    <td colspan="4"><sub>Snapshot: 26 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
+    <td colspan="4"><sub>Snapshot: 27 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
   </tr>
 </table>
 
@@ -71,6 +71,8 @@ It follows work beyond the commit: the original problem, implementation, regress
 ---
 
 ## 01 — Selected work
+
+**Inspect AI · cached prompt-token accounting** — [UKGovernmentBEIS/inspect_ai #5672](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) merged on 27 December 2026 after approval by @dragonstyle; fixes cached-input token reporting across the OpenAI Responses and Gemini bridges, with focused regression coverage and a passing full-build workflow on the contributor fork.
 
 **icalendar · recurrence intervals** — [PyCalendar/icalendar #2066](https://github.com/PyCalendar/icalendar/pull/2066) merged on 26 December 2026; adds an `interval` property to `vRecur` recurrence rules, with regression tests.
 
