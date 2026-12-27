@@ -57,7 +57,7 @@ The [email-verified non-PR ledger](../research/2026-11-28-non-pr-external-work.m
 - [Inspect AI #5675](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5675) — **closed without merge · December 26, 2026** — superseded by upstream #5704
 - [Inspect AI #5670](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5670) — **merged upstream · October 4, 2026**
 - [Inspect AI #5671](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5671) — **closed without merge · December 26, 2026** — superseded by upstream #5652
-- [Inspect AI #5672](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) — **open upstream · ready for review**; narrowed to cached-read token accounting after maintainer feedback; full build passed on the fork
+- [Inspect AI #5672](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5672) — fixes cached prompt-token accounting across OpenAI Responses and Gemini bridges; approved by @dragonstyle and **merged upstream · December 27, 2026**.
 - [Microsoft PyRIT #2976](https://github.com/microsoft/PyRIT/pull/2976) — **merged upstream · October 6, 2026** — preserves word-selection parameters in `StringJoinConverter` identifiers.
 - [NousResearch Hermes Agent #127233](https://github.com/NousResearch/hermes-agent/pull/127233) — **closed without merge** (duplicate of #122824)
 - [Hermes Agent #135229](https://github.com/NousResearch/hermes-agent/pull/135229) — **closed without merge**
