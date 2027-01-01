@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "generated_from": "contributions/ALL_PR_HISTORY.md",
-  "observed_at": "2026-12-27",
+  "observed_at": "2027-01-01",
   "scope": "external OSS authored pull requests; aspire488-owned repositories excluded",
   "counts": {
     "total": 76,
     "merged": 24,
-    "open_upstream": 21,
+    "open_upstream": 20,
     "open_fork": 0,
-    "closed": 31
+    "closed": 32
   },
   "contributions": [
     {
@@ -580,7 +580,7 @@
       "owner": "NousResearch",
       "repository": "hermes-agent",
       "pr": 134658,
-      "status": "open_upstream",
+      "status": "closed",
       "summary": "Fixes #134632; satisfies verbatimModuleSyntax type-only import requirements; observed 2026-10-21",
       "source": "github"
     },

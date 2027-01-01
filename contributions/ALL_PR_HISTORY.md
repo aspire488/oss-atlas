@@ -1,6 +1,6 @@
 # Complete External OSS PR History
 
-> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on December 27, 2026.
+> Historical index of authored pull requests against **external open-source repositories**, based on GitHub state refreshed on January 1, 2027.
 
 This archive intentionally excludes PRs in repositories owned by `aspire488`. Those belong to the engineering portfolio, not the external OSS contribution ledger.
 
@@ -9,9 +9,9 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 | Status | Count |
 |---|---:|
 | Merged upstream | 24 |
-| Open upstream | 21 |
+| Open upstream | 20 |
 | Open fork-side | 0 |
-| Closed without merge | 31 |
+| Closed without merge | 32 |
 | **External OSS PRs** | **76** |
 
 ## Merged upstream
@@ -45,7 +45,6 @@ This archive intentionally excludes PRs in repositories owned by `aspire488`. Th
 
 
 - [manaflow-ai/cmux #21749 — OpenCode database snapshot sidecar tests](https://github.com/manaflow-ai/cmux/pull/21749) — open upstream PR; native macOS/Xcode tests and requested CLA signature remain pending.
-- [NousResearch/hermes-agent #134658 — use type-only imports for session source types](https://github.com/NousResearch/hermes-agent/pull/134658) — fixes #134632.
 
 - [NousResearch/hermes-agent #123846 — fix(batch): accept Fire tuple args and numeric run names](https://github.com/NousResearch/hermes-agent/pull/123846)
 - [NousResearch/hermes-agent #123850 — fix(batch): keep tool-search bridge trajectories](https://github.com/NousResearch/hermes-agent/pull/123850)
@@ -105,6 +104,7 @@ No open fork-side PRs against external repositories are recorded in this snapsho
 - [NVIDIA/garak #2234 — Fix/paraphrase transformers compat](https://github.com/NVIDIA/garak/pull/2234) — closed without merge on 2026-12-26.
 - [UKGovernmentBEIS/inspect_ai #5675 — preserve eval-level error during stream conversion](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5675) — closed without merge on 2026-12-26; superseded by upstream #5704, already in `main`.
 - [UKGovernmentBEIS/inspect_ai #5671 — convert structured validation failures to parsing errors](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5671) — closed without merge on 2026-12-26; superseded by upstream #5652, already in `main`.
+- [NousResearch/hermes-agent #134658 — use type-only imports for session source types](https://github.com/NousResearch/hermes-agent/pull/134658) — fixes #134632.
 
 ## Status rules
 
