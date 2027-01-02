@@ -195,6 +195,18 @@ class RefreshTest(unittest.TestCase):
         many = BASE_ITEMS + [item(f"{BASE}/x/y/pull/{n}") for n in range(10, 15)]
         self.assertEqual(len(atlas_github.fetch_authored_prs(fake_get(many, per_page=2))), 8)
 
+    def test_pagination_uses_stable_creation_order(self):
+        calls = []
+        base_get = fake_get(BASE_ITEMS, per_page=2)
+
+        def recording_get(path, params=None):
+            calls.append(dict(params or {}))
+            return base_get(path, params)
+
+        self.assertEqual(len(atlas_github.fetch_authored_prs(recording_get)), len(BASE_ITEMS))
+        self.assertEqual(calls[0]["sort"], "created")
+        self.assertEqual(calls[0]["order"], "asc")
+
     def test_second_run_is_byte_identical(self):
         items = [BASE_ITEMS[0], item(B, state="closed", merged="2026-11-05T00:00:00Z"), BASE_ITEMS[2],
                  item(NEW, created="2026-11-08T10:00:00Z")]
