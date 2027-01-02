@@ -30,11 +30,11 @@ It follows work beyond the commit: the original problem, implementation, regress
   <tr>
     <td align="center" width="25%"><sub>TOTAL</sub><br><strong><samp>76</samp></strong></td>
     <td align="center" width="25%"><sub>MERGED</sub><br><strong><samp>24</samp></strong></td>
-    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>21</samp></strong></td>
-    <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>31</samp></strong></td>
+    <td align="center" width="25%"><sub>OPEN</sub><br><strong><samp>20</samp></strong></td>
+    <td align="center" width="25%"><sub>CLOSED</sub><br><strong><samp>32</samp></strong></td>
   </tr>
   <tr>
-    <td colspan="4"><sub>Snapshot: 27 December 2026 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
+    <td colspan="4"><sub>Snapshot: 2 January 2027 · Personal-fork PRs excluded · Counts sourced from the canonical PR ledger</sub></td>
   </tr>
 </table>
 
